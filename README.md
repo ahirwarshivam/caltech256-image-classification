@@ -130,6 +130,89 @@ The models are trained using:
 Training and validation losses are recorded and visualized to observe model learning behaviour.
 
 ---
+## 9. Results
 
+The models are evaluated using:
+
+- Accuracy
+- Precision
+- Recall
+- F1-Score
+
+### Performance Comparison
+
+| Model | Accuracy | Precision | Recall | F1-Score |
+|-------|----------|-----------|--------|----------|
+| CNN from Scratch | To be updated | To be updated | To be updated | To be updated |
+| ResNet50 | To be updated | To be updated | To be updated | To be updated |
+| ResNet50 Fine-Tuned | To be updated | To be updated | To be updated | To be updated |
+
+### Training Results
+
+Important graphs and visualizations will be added to the `results/` folder.
+
+---
+
+## 10. Key Learnings
+
+- Image preprocessing
+- Data augmentation
+- Dataset splitting
+- PyTorch DataLoader
+- CNN architecture
+- Model training and validation
+- Transfer learning
+- ResNet50
+- GPU-based training
+- Classification metrics
+- Model performance comparison
+
+---
+
+## 11. How to Run
+
+### Step 1: Clone the Repository
+
+```bash
+git clone <your-repository-url>
+```
+
+### Step 2: Open the Notebook
+
+Open `Caltech256_Image_Classification.ipynb` using Jupyter Notebook or Google Colab.
+
+### Step 3: Install Required Libraries
+
+```bash
+pip install torch torchvision numpy matplotlib scikit-learn
+```
+
+### Step 4: Run the Notebook
+
+Execute the notebook cells sequentially. The Caltech256 dataset will be downloaded automatically.
+
+---
+
+## 12. Project Structure
+
+```text
+caltech256-image-classification/
+│
+├── README.md
+├── Caltech256_Image_Classification.ipynb
+│
+└── results/
+    ├── training_loss.png
+    ├── accuracy.png
+    └── confusion_matrix.png
+```
+
+---
+
+## 13. Project Type
+
+**Academic / Deep Learning Project**
+
+This project was developed as part of a Deep Learning assignment and demonstrates practical implementation of image classification using PyTorch, CNNs, and transfer learning with ResNet50.
 
 
