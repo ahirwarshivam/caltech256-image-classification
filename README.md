@@ -179,7 +179,7 @@ git clone <https://github.com/ahirwarshivam/caltech256-image-classification>
 
 ### Step 2: Open the Notebook
 
-Open `Caltech256_Image_Classification.ipynb` using Jupyter Notebook or Google Colab.
+Open `image_Classification.ipynb` using Jupyter Notebook or Google Colab.
 
 ### Step 3: Install Required Libraries
 
@@ -199,7 +199,7 @@ Execute the notebook cells sequentially. The Caltech256 dataset will be download
 caltech256-image-classification/
 │
 ├── README.md
-├── Caltech256_Image_Classification.ipynb
+├── image_Classification.ipynb
 │
 └── results/
     ├── training_loss.png
