@@ -117,4 +117,19 @@ Initially, the pre-trained parameters are frozen and the final classification la
 The project also experiments with unfreezing the last blocks of the network for further fine-tuning.
 
 ---
+## 8. Model Training
+
+The models are trained using:
+
+- **Optimizer:** Adam
+- **Loss Function:** Cross Entropy Loss
+- **Learning Rate:** 0.001
+- **Batch Size:** 64
+- **GPU:** Used when CUDA is available
+
+Training and validation losses are recorded and visualized to observe model learning behaviour.
+
+---
+
+
 
