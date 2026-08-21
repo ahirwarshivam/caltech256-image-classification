@@ -174,7 +174,7 @@ Important graphs and visualizations will be added to the `results/` folder.
 ### Step 1: Clone the Repository
 
 ```bash
-git clone <your-repository-url>
+git clone <https://github.com/ahirwarshivam/caltech256-image-classification>
 ```
 
 ### Step 2: Open the Notebook
