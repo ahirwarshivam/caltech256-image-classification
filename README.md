@@ -91,3 +91,30 @@ Validation
 Testing
         ↓
 Performance Evaluation
+```
+
+---
+
+## 7. Models Implemented
+
+### 7.1 CNN from Scratch
+
+A custom CNN architecture is implemented using:
+
+- Convolutional layers
+- ReLU activation
+- Batch Normalization
+- Max Pooling
+- Fully Connected layers
+- Dropout
+
+### 7.2 ResNet50 Transfer Learning
+
+A pre-trained ResNet50 model with ImageNet weights is used.
+
+Initially, the pre-trained parameters are frozen and the final classification layer is replaced according to the Caltech256 classification task.
+
+The project also experiments with unfreezing the last blocks of the network for further fine-tuning.
+
+---
+
