@@ -152,20 +152,17 @@ Training and validation losses are recorded and visualized to observe model lear
 ---
 ## 9. Results
 
-The models are evaluated using:
-
-- Accuracy
-- Precision
-- Recall
-- F1-Score
-
-### Performance Comparison
+The models are evaluated using Accuracy, Precision, Recall, and F1-Score.
 
 | Model | Accuracy | Precision | Recall | F1-Score |
-|-------|----------|-----------|--------|----------|
-| CNN from Scratch | To be updated | To be updated | To be updated | To be updated |
-| ResNet50 | To be updated | To be updated | To be updated | To be updated |
-| ResNet50 Fine-Tuned | To be updated | To be updated | To be updated | To be updated |
+|---|---:|---:|---:|---:|
+| CNN from Scratch | 5.88% | 0.46% | 5.88% | 0.85% |
+| Pre-trained ResNet50 | 37.43% | 19.17% | 37.43% | 24.17% |
+| Fine-tuned ResNet50 | 12.11% | 2.54% | 12.11% | 4.06% |
+
+The **pre-trained ResNet50** achieved the best performance among the three models, with an accuracy of **37.43%** and an F1-score of **24.17%**.
+
+Training and validation loss plots are included in the `results/` folder.
 
 ### Training Results
 
