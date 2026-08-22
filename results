@@ -1,1 +1,4 @@
-
+results/
+├── cnn_training_validation_loss.png
+├── resnet50_training_validation_loss.png
+└── finetuned_resnet50_training_validation_loss.png
