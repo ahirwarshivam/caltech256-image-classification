@@ -2,11 +2,14 @@
 
 ## 1. Project Overview
 
-This project implements an image classification pipeline using the Caltech256 dataset and PyTorch.
+This project focuses on image classification using the **Caltech256 dataset** and **PyTorch**.
 
-The project explores image preprocessing, data augmentation, dataset splitting, CNN-based classification, and transfer learning using a pre-trained ResNet50 model.
+Two approaches are implemented and compared:
 
-The performance of the trained models is evaluated using standard classification metrics.
+1. A **CNN model built from scratch**
+2. A **pre-trained ResNet50 model** using transfer learning
+
+The project also explores fine-tuning selected layers of the pre-trained ResNet50 model.
 
 ---
 
@@ -16,9 +19,10 @@ The main objectives of this project are:
 
 - To perform image classification using Deep Learning.
 - To understand image preprocessing and data augmentation.
-- To implement and train a CNN model from scratch.
-- To apply transfer learning using a pre-trained ResNet50 model.
-- To evaluate and compare model performance using standard classification metrics.
+- To implement a CNN model from scratch using PyTorch.
+- To use a pre-trained ResNet50 model for transfer learning.
+- To fine-tune selected layers of the pre-trained model.
+- To evaluate model performance using standard classification metrics.
 
 ---
 
@@ -26,7 +30,7 @@ The main objectives of this project are:
 
 The project uses the **Caltech256** image dataset.
 
-The dataset is downloaded automatically using `torchvision` when the notebook is executed.
+The dataset is downloaded automatically using `torchvision`.
 
 The dataset is divided into:
 
@@ -34,7 +38,7 @@ The dataset is divided into:
 - **15% Validation**
 - **15% Testing**
 
-A batch size of **64** is used for training and evaluation.
+A batch size of **64** is used for the DataLoaders.
 
 ---
 
@@ -44,26 +48,42 @@ A batch size of **64** is used for training and evaluation.
 - PyTorch
 - Torchvision
 - NumPy
+- Pandas
 - Matplotlib
 - Scikit-learn
 - Jupyter Notebook / Google Colab
-- CUDA/GPU (when available)
+- CUDA / GPU (when available)
 
 ---
 
 ## 5. Data Preprocessing
 
-The images are resized to **224 × 224** and converted to RGB format.
+All input images are resized to:
 
-For training, the following data augmentation techniques are applied:
+**224 × 224 pixels**
+
+The images are converted to RGB format.
+
+### Training Augmentation
+
+The following transformations are applied to the training images:
 
 - Random Horizontal Flip
-- Random Rotation
+- Random Rotation of 15 degrees
 - Color Jitter
+- Conversion to Tensor
+- ImageNet normalization
 
-The images are then converted into tensors and normalized using ImageNet mean and standard deviation.
+### Validation and Testing
 
-For validation and testing, only resizing, RGB conversion, tensor conversion, and normalization are applied.
+For validation and testing, augmentation is not applied.
+
+The images are:
+
+- Resized to 224 × 224
+- Converted to RGB
+- Converted to Tensor
+- Normalized using ImageNet mean and standard deviation
 
 ---
 
@@ -78,11 +98,11 @@ Image Preprocessing
         ↓
 Data Augmentation
         ↓
-Train / Validation / Test Split
+70% Train / 15% Validation / 15% Test
         ↓
 DataLoader
         ↓
-Deep Learning Model
+CNN / ResNet50
         ↓
 Model Training
         ↓
